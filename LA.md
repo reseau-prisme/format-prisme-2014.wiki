@@ -1,4 +1,4 @@
-## LA - LANGUE (répétable) ##
+## Champ LA : LANGUE (répétable) ##
 
 ### Description ###
 

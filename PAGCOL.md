@@ -1,4 +1,4 @@
-## PAGCOL - AUTRES CARACTERISTIQUES MATERIELLES (répétable) ##
+## Champ PAGCOL : AUTRES CARACTERISTIQUES MATERIELLES (répétable) ##
 
 ### Description ###
 

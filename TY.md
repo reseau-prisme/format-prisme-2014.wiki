@@ -1,4 +1,4 @@
-## TY - TYPE DOCUMENT (monovalué) ##
+## Champ TY : TYPE DOCUMENT (monovalué) ##
 
 ### Description ###
 

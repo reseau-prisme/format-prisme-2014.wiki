@@ -1,4 +1,4 @@
-## DOC - Informations documentaires (répétable) ##
+## Champ DOC : Informations documentaires (répétable) ##
 
 ### Description ###
 

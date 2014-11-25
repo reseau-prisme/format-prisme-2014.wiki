@@ -1,4 +1,4 @@
-## TP - TITRE DE LA REVUE (monovalué) ##
+## Champ TP : TITRE DE LA REVUE (monovalué) ##
 
 ### Description ###
 

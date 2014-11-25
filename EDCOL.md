@@ -1,4 +1,4 @@
-## EDCOL - COLLECTION (monovalué) ##
+## Champ EDCOL : COLLECTION (monovalué) ##
 
 ### Description ###
 

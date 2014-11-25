@@ -1,4 +1,4 @@
-## DENP - DESCRIPTEURS NOMS PROPRES (répétable) ##
+## Champ DENP : DESCRIPTEURS NOMS PROPRES (répétable) ##
 
 ### Description ###
 

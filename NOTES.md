@@ -1,4 +1,4 @@
-## NOTES - Notes et autres informations (monovalué) ##
+## Champ NOTES : Notes et autres informations (monovalué) ##
 
 ### Description ###
 

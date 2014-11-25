@@ -1,4 +1,4 @@
-## DOM - DOMAINE (répétable) ##
+## Champ DOM : DOMAINE (répétable) ##
 
 ### Description ###
 

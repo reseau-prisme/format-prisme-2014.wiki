@@ -1,4 +1,4 @@
-## DP - DATE DE PUBLICATION (monovalué) ##
+## Champ DP : DATE DE PUBLICATION (monovalué) ##
 
 ### Description ###
 

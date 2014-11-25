@@ -1,4 +1,4 @@
-## GO - ZONE GEOGRAPHIQUE (répétable) ##
+## Champ GO : ZONE GEOGRAPHIQUE (répétable) ##
 
 ### Description ###
 

@@ -1,6 +1,6 @@
-## Format Prisme 2014 ##
+## Description du format Prisme 2014 ##
 
-Liste des champs :
+Voici la liste des champs disponibles :
 
 | Champ                    | Description                         | Type       |
 | ------------------------ | ----------------------------------- | ---------- |

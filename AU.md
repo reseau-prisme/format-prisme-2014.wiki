@@ -1,4 +1,4 @@
-## AU - AUTEUR(S) (répétable) ##
+## Champ AU : AUTEUR(S) (répétable) ##
 
 ### Description ###
 

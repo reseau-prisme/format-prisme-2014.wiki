@@ -1,4 +1,4 @@
-## CD - CANDIDATS DESCRIPTEURS (répétable) ##
+## Champ CD : CANDIDATS DESCRIPTEURS (répétable) ##
 
 ### Description ###
 

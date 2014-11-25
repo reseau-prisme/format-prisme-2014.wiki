@@ -1,4 +1,4 @@
-## TAG - Tatouage de notices, Liste (répétable) ##
+## Champ TAG : Tatouage de notices, Liste (répétable) ##
 
 ### Description ###
 

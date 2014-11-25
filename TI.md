@@ -1,4 +1,4 @@
-## TI - TITRE (monovalué) ##
+## Champ TI : TITRE (monovalué) ##
 
 ### Description ###
 

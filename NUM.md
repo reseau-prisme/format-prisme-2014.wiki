@@ -1,4 +1,4 @@
-## NUM - NUMERO DE PARUTION (monovalué) ##
+## Champ NUM : NUMERO DE PARUTION (monovalué) ##
 
 ### Description ###
 

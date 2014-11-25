@@ -1,4 +1,4 @@
-## DATRI - DATE DE TRI (monovalué) ##
+## Champ DATRI : DATE DE TRI (monovalué) ##
 
 ### Description ###
 

@@ -1,4 +1,4 @@
-## PAG - PAGINATION (monovalué) ##
+## Champ PAG : PAGINATION (monovalué) ##
 
 ### Description ###
 

@@ -1,4 +1,4 @@
-## COL - COLLOQUE (monovalué) ##
+## Champ COL : COLLOQUE (monovalué) ##
 
 ### Description ###
 

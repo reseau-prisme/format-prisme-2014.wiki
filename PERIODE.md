@@ -1,4 +1,4 @@
-## PERIODE - PERIODICITE (monovalué) ##
+## Champ PERIODE : PERIODICITE (monovalué) ##
 
 ### Description ###
 

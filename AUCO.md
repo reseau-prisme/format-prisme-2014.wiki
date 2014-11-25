@@ -1,4 +1,4 @@
-## AUCO - COLLECTIVITES AUTEURS (répétable) ##
+## Champ AUCO : COLLECTIVITES AUTEURS (répétable) ##
 
 ### Description ###
 

@@ -1,4 +1,4 @@
-## MEL - Adresse email (monovalué) ##
+## Champ MEL : Adresse email (monovalué) ##
 
 ### Description ###
 

@@ -1,4 +1,4 @@
-## EDLIEU - LIEU D'EDITION (monovalué) ##
+## Champ EDLIEU : LIEU D'EDITION (monovalué) ##
 
 ### Description ###
 

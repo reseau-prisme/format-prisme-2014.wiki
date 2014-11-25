@@ -1,4 +1,4 @@
-## DE - DESCRIPTEURS (répétable) ##
+## Champ DE : DESCRIPTEURS (répétable) ##
 
 ### Description ###
 

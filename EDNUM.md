@@ -1,4 +1,4 @@
-## EDNUM - REEDITION (monovalué) ##
+## Champ EDNUM : REEDITION (monovalué) ##
 
 ### Description ###
 

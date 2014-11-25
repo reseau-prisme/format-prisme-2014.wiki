@@ -1,4 +1,4 @@
-## ISBN - ISBN (monovalué) ##
+## Champ ISBN : ISBN (monovalué) ##
 
 ### Description ###
 

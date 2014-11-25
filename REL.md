@@ -1,4 +1,4 @@
-## REL - Relation avec d'autres notices (répétable) ##
+## Champ REL : Relation avec d'autres notices (répétable) ##
 
 ### Description ###
 

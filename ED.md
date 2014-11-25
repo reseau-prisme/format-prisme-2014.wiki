@@ -1,4 +1,4 @@
-## ED - EDITEUR (monovalué) ##
+## Champ ED : EDITEUR (monovalué) ##
 
 ### Description ###
 

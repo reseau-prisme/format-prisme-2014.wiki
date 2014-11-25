@@ -1,4 +1,4 @@
-## SUP - SUPPORT DU DOCUMENT (répétable) ##
+## Champ SUP : SUPPORT DU DOCUMENT (répétable) ##
 
 ### Description ###
 

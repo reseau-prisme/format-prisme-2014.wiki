@@ -1,4 +1,4 @@
-## AS - AUTEURS SECONDAIRES (répétable) ##
+## Champ AS : AUTEURS SECONDAIRES (répétable) ##
 
 ### Description ###
 

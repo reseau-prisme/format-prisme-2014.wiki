@@ -1,4 +1,4 @@
-## HI - PERIODE HISTORIQUE (répétable) ##
+## Champ HI : PERIODE HISTORIQUE (répétable) ##
 
 ### Description ###
 

@@ -1,4 +1,4 @@
-## DS - DATE DE SAISIE (monovalué) ##
+## Champ DS : DATE DE SAISIE (monovalué) ##
 
 ### Description ###
 

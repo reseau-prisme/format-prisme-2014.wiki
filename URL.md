@@ -1,4 +1,4 @@
-## URL - ADRESSE DU SITE (monovalué) ##
+## Champ URL : ADRESSE DU SITE (monovalué) ##
 
 ### Description ###
 

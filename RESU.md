@@ -1,4 +1,4 @@
-## RESU - RESUME (monovalué) ##
+## Champ RESU : RESUME (monovalué) ##
 
 ### Description ###
 

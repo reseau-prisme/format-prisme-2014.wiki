@@ -1,4 +1,4 @@
-## DC - DATE DE CONSULTATION DU SITE (monovalué) ##
+## Champ DC : DATE DE CONSULTATION DU SITE (monovalué) ##
 
 ### Description ###
 

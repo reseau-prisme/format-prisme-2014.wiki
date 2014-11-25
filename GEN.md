@@ -1,4 +1,4 @@
-## GEN - GENRE DU DOCUMENT (répétable) ##
+## Champ GEN : GENRE DU DOCUMENT (répétable) ##
 
 ### Description ###
 
