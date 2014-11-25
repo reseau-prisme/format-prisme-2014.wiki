@@ -1,1 +1,1 @@
-footer
+Prisme - Réseau documentaire en sciences et action sociale
