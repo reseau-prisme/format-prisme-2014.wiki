@@ -1,1 +1,1 @@
-[Commits](_history)
+[Historique](_history)
