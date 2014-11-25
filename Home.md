@@ -1,5 +1,5 @@
-Welcome to the format-prisme-2014 wiki!
+Ce wiki contient des informations sur le format des notices Prisme.
 
-***
+- [Liste des champs](Format-prisme-2014)
+- [Description du format d'échange](Format-echange)
 
-modif from egit
