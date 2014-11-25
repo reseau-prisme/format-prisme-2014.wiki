@@ -1,2 +1,2 @@
-[[Home]]
-[Historique](_history)
+- [[Home]]
+- [Historique](_history)
