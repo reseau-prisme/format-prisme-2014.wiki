@@ -1,4 +1,5 @@
 - [Page d'accueil](Home)
 - [Liste des champs](Format-prisme-2014)
-- [Description du format d'échange](Format-d'échange)
+- [Tables d'autorité](Tables)
+- [Format d'échange](Format-d'échange)
 - [Historique du wiki](_history)
