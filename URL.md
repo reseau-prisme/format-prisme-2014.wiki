@@ -1,10 +1,17 @@
-## Champ URL : ADRESSE DU SITE (monovalué) ##
+## Champ `URL` : Adresse du site (url, monovalué) ##
 
 ### Description ###
 
-ADRESSE DU SITE.
+Adresse du site.
 
-Le champ URL est monovalué.
+Le champ `URL` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

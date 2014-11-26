@@ -1,10 +1,17 @@
-## Champ DP : DATE DE PUBLICATION (monovalué) ##
+## Champ `DP` : Date de publication (date, monovalué) ##
 
 ### Description ###
 
-DATE DE PUBLICATION.
+Date de publication.
 
-Le champ DP est monovalué.
+Le champ `DP` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

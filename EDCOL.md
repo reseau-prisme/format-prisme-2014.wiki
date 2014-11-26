@@ -1,10 +1,17 @@
-## Champ EDCOL : COLLECTION (monovalué) ##
+## Champ `EDCOL` : Collection (texte, monovalué) ##
 
 ### Description ###
 
-COLLECTION.
+Collection.
 
-Le champ EDCOL est monovalué.
+Le champ `EDCOL` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

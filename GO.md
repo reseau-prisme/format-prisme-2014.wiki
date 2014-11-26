@@ -1,10 +1,18 @@
-## Champ GO : ZONE GEOGRAPHIQUE (répétable) ##
+## Champ `GO` : Zone(s) géographique(s) (texte, répétable) ##
 
 ### Description ###
 
-ZONE GEOGRAPHIQUE.
+Zone(s) géographique(s).
 
-Le champ GO est répétable.
+Le champ `GO` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
+Ce séparateur *ne doit pas* être utilisé au sein d'un article.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

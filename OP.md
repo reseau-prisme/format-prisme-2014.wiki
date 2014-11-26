@@ -1,10 +1,19 @@
-## Champ OP : ORGANISME (monovalué) ##
+## Champ `OP` : Organisme producteur (texte, sur table, monovalué) ##
 
 ### Description ###
 
-ORGANISME.
+Organisme producteur.
 
-Le champ OP est monovalué.
+Le champ `OP` est monovalué.
+
+Le champ `OP` utilise la table [table-producteurs](table-producteurs).
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

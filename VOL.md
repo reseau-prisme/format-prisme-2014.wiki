@@ -1,10 +1,17 @@
-## Champ VOL : VOLUME DE PARUTION (monovalué) ##
+## Champ `VOL` : Numéro de volume (texte, monovalué) ##
 
 ### Description ###
 
-VOLUME DE PARUTION.
+Numéro de volume.
 
-Le champ VOL est monovalué.
+Le champ `VOL` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

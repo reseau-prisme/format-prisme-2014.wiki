@@ -1,10 +1,20 @@
-## Champ DOM : DOMAINE (répétable) ##
+## Champ `DOM` : Domaine (texte, sur table, répétable) ##
 
 ### Description ###
 
-DOMAINE.
+Domaine.
 
-Le champ DOM est répétable.
+Le champ `DOM` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
+Ce séparateur *ne doit pas* être utilisé au sein d'un article.
+
+Le champ `DOM` utilise la table [table-domaines](table-domaines).
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

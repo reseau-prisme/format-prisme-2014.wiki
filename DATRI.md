@@ -1,10 +1,17 @@
-## Champ DATRI : DATE DE TRI (monovalué) ##
+## Champ `DATRI` : Date de tri (date, monovalué) ##
 
 ### Description ###
 
-DATE DE TRI.
+Date de tri.
 
-Le champ DATRI est monovalué.
+Le champ `DATRI` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

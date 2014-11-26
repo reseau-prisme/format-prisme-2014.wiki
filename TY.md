@@ -1,10 +1,19 @@
-## Champ TY : TYPE DOCUMENT (monovalué) ##
+## Champ `TY` : Type de document (texte, sur table, monovalué) ##
 
 ### Description ###
 
-TYPE DOCUMENT.
+Type de document.
 
-Le champ TY est monovalué.
+Le champ `TY` est monovalué.
+
+Le champ `TY` utilise la table [table-types](table-types).
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

@@ -1,10 +1,18 @@
-## Champ PAGCOL : AUTRES CARACTERISTIQUES MATERIELLES (répétable) ##
+## Champ `PAGCOL` : Autres caractéristiques matérielles (texte, répétable) ##
 
 ### Description ###
 
-AUTRES CARACTERISTIQUES MATERIELLES.
+Autres caractéristiques matérielles.
 
-Le champ PAGCOL est répétable.
+Le champ `PAGCOL` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
+Ce séparateur *ne doit pas* être utilisé au sein d'un article.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

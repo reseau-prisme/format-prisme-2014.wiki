@@ -4,44 +4,44 @@ Voici la liste des champs disponibles :
 
 | Champ                    | Description                         | Type       |
 | ------------------------ | ----------------------------------- | ---------- |
-| [[REF]]                  | REFERENCE                           | monovalué  |
-| [[OP]]                   | ORGANISME                           | monovalué  |
-| [[DS]]                   | DATE DE SAISIE                      | monovalué  |
-| [[TY]]                   | TYPE DOCUMENT                       | monovalué  |
-| [[GEN]]                  | GENRE DU DOCUMENT                   | répétable  |
-| [[SUP]]                  | SUPPORT DU DOCUMENT                 | répétable  |
-| [[URL]]                  | ADRESSE DU SITE                     | monovalué  |
-| [[DC]]                   | DATE DE CONSULTATION DU SITE        | monovalué  |
-| [[AU]]                   | AUTEUR(S)                           | répétable  |
-| [[AUCO]]                 | COLLECTIVITES AUTEURS               | répétable  |
-| [[AS]]                   | AUTEURS SECONDAIRES                 | répétable  |
-| [[TI]]                   | TITRE                               | monovalué  |
-| [[TN]]                   | TITRE DU DOSSIER                    | monovalué  |
-| [[COL]]                  | COLLOQUE                            | monovalué  |
-| [[TP]]                   | TITRE DE LA REVUE                   | monovalué  |
-| [[VOL]]                  | VOLUME DE PARUTION                  | monovalué  |
-| [[NUM]]                  | NUMERO DE PARUTION                  | monovalué  |
-| [[PERIODE]]              | PERIODICITE                         | monovalué  |
-| [[ED]]                   | EDITEUR                             | monovalué  |
-| [[EDLIEU]]               | LIEU D'EDITION                      | monovalué  |
-| [[EDCOL]]                | COLLECTION                          | monovalué  |
-| [[EDNUM]]                | REEDITION                           | monovalué  |
-| [[ISBN]]                 | ISBN                                | monovalué  |
-| [[DP]]                   | DATE DE PUBLICATION                 | monovalué  |
-| [[DATRI]]                | DATE DE TRI                         | monovalué  |
-| [[ND]]                   | DIPLÔME                             | monovalué  |
-| [[PAG]]                  | PAGINATION                          | monovalué  |
-| [[PAGCOL]]               | AUTRES CARACTERISTIQUES MATERIELLES | répétable  |
-| [[LA]]                   | LANGUE                              | répétable  |
-| [[DOM]]                  | DOMAINE                             | répétable  |
-| [[DE]]                   | DESCRIPTEURS                        | répétable  |
-| [[CD]]                   | CANDIDATS DESCRIPTEURS              | répétable  |
-| [[DENP]]                 | DESCRIPTEURS NOMS PROPRES           | répétable  |
-| [[GO]]                   | ZONE GEOGRAPHIQUE                   | répétable  |
-| [[HI]]                   | PERIODE HISTORIQUE                  | répétable  |
-| [[DOC]]                  | Informations documentaires          | répétable  |
-| [[TAG]]                  | Tatouage de notices, Liste          | répétable  |
-| [[RESU]]                 | RESUME                              | monovalué  |
-| [[NOTES]]                | Notes et autres informations        | monovalué  |
-| [[MEL]]                  | Adresse email                       | monovalué  |
-| [[REL]]                  | Relation avec d'autres notices      | répétable  |
+| [REF](REF)               | Numéro de référence                 | entier, monovalué |
+| [OP](OP)                 | Organisme producteur                | texte, sur table, monovalué |
+| [DS](DS)                 | Date de saisie                      | date, monovalué |
+| [TY](TY)                 | Type de document                    | texte, sur table, monovalué |
+| [GEN](GEN)               | Genre du document                   | texte, sur table, répétable |
+| [SUP](SUP)               | Support du document                 | texte, sur table, répétable |
+| [URL](URL)               | Adresse du site                     | url, monovalué |
+| [DC](DC)                 | Date de consultation du site        | date, monovalué |
+| [AU](AU)                 | Personne(s) auteur                  | texte structuré, répétable |
+| [AUCO](AUCO)             | Collectivité(s) auteur              | texte structuré, sur table, répétable |
+| [AS](AS)                 | Personne(s) auteur secondaire       | texte structuré, sur table, répétable |
+| [TI](TI)                 | Titre                               | texte, monovalué |
+| [TN](TN)                 | Titre du dossier                    | texte, monovalué |
+| [COL](COL)               | Colloque                            | texte structuré, monovalué |
+| [TP](TP)                 | Titre de la revue                   | texte, sur table, monovalué |
+| [VOL](VOL)               | Numéro de volume                    | texte, monovalué |
+| [NUM](NUM)               | Numéro de fascicule                 | texte, monovalué |
+| [PERIODE](PERIODE)       | Périodicité                         | texte, monovalué |
+| [ED](ED)                 | Editeur                             | texte structuré, monovalué |
+| [EDLIEU](EDLIEU)         | Lieu d'édition                      | texte, monovalué |
+| [EDCOL](EDCOL)           | Collection                          | texte, monovalué |
+| [EDNUM](EDNUM)           | Réédition                           | texte, monovalué |
+| [ISBN](ISBN)             | Numéro officiel du document (ISBN, ISSN, DOI...) | texte structuré, monovalué |
+| [DP](DP)                 | Date de publication                 | date, monovalué |
+| [DATRI](DATRI)           | Date de tri                         | date, monovalué |
+| [ND](ND)                 | Diplôme                             | texte structuré, monovalué |
+| [PAG](PAG)               | Pagination                          | texte, monovalué |
+| [PAGCOL](PAGCOL)         | Autres caractéristiques matérielles | texte, répétable |
+| [LA](LA)                 | Langue                              | texte, sur table, répétable |
+| [DOM](DOM)               | Domaine                             | texte, sur table, répétable |
+| [DE](DE)                 | Descripteurs                        | texte, sur table, répétable |
+| [CD](CD)                 | Candidats descripteurs              | texte, répétable |
+| [DENP](DENP)             | Descripteurs noms propres           | texte, répétable |
+| [GO](GO)                 | Zone(s) géographique(s)             | texte, répétable |
+| [HI](HI)                 | Période(s) historique(s)            | texte, répétable |
+| [DOC](DOC)               | Informations documentaires          | texte, sur table, répétable |
+| [TAG](TAG)               | Tatouage de notices, Liste          | texte, répétable |
+| [RESU](RESU)             | Résumé                              | texte, monovalué |
+| [NOTES](NOTES)           | Notes et autres informations        | texte, monovalué |
+| [MEL](MEL)               | Adresse email                       | e-mail, monovalué |
+| [REL](REL)               | Relation avec d'autres notices      | entier, répétable |

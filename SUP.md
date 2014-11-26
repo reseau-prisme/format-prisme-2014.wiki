@@ -1,10 +1,20 @@
-## Champ SUP : SUPPORT DU DOCUMENT (répétable) ##
+## Champ `SUP` : Support du document (texte, sur table, répétable) ##
 
 ### Description ###
 
-SUPPORT DU DOCUMENT.
+Support du document.
 
-Le champ SUP est répétable.
+Le champ `SUP` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
+Ce séparateur *ne doit pas* être utilisé au sein d'un article.
+
+Le champ `SUP` utilise la table [table-supports](table-supports).
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

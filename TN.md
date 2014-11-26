@@ -1,10 +1,17 @@
-## Champ TN : TITRE DU DOSSIER (monovalué) ##
+## Champ `TN` : Titre du dossier (texte, monovalué) ##
 
 ### Description ###
 
-TITRE DU DOSSIER.
+Titre du dossier.
 
-Le champ TN est monovalué.
+Le champ `TN` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

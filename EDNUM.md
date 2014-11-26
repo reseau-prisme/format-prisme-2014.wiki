@@ -1,10 +1,17 @@
-## Champ EDNUM : REEDITION (monovalué) ##
+## Champ `EDNUM` : Réédition (texte, monovalué) ##
 
 ### Description ###
 
-REEDITION.
+Réédition.
 
-Le champ EDNUM est monovalué.
+Le champ `EDNUM` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

@@ -1,10 +1,17 @@
-## Champ NUM : NUMERO DE PARUTION (monovalué) ##
+## Champ `NUM` : Numéro de fascicule (texte, monovalué) ##
 
 ### Description ###
 
-NUMERO DE PARUTION.
+Numéro de fascicule.
 
-Le champ NUM est monovalué.
+Le champ `NUM` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

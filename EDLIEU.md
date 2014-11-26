@@ -1,10 +1,17 @@
-## Champ EDLIEU : LIEU D'EDITION (monovalué) ##
+## Champ `EDLIEU` : Lieu d'édition (texte, monovalué) ##
 
 ### Description ###
 
-LIEU D'EDITION.
+Lieu d'édition.
 
-Le champ EDLIEU est monovalué.
+Le champ `EDLIEU` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

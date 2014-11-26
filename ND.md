@@ -1,10 +1,27 @@
-## Champ ND : DIPLÔME (monovalué) ##
+## Champ `ND` : Diplôme (texte structuré, monovalué) ##
 
 ### Description ###
 
-DIPLÔME.
+Diplôme.
 
-Le champ ND est monovalué.
+Le champ `ND` est monovalué.
+
+Le champ `ND` contient plusieurs informations qui doivent être saisies selon le format suivant :
+
+    zone1 `sép1` zone2 `sép2` zone3
+
+*Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
+
+- zone1 : contient...
+- zone2 : indique...
+- zone3 : optionnel, permet de...
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

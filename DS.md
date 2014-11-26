@@ -1,10 +1,17 @@
-## Champ DS : DATE DE SAISIE (monovalué) ##
+## Champ `DS` : Date de saisie (date, monovalué) ##
 
 ### Description ###
 
-DATE DE SAISIE.
+Date de saisie.
 
-Le champ DS est monovalué.
+Le champ `DS` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

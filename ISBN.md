@@ -1,10 +1,27 @@
-## Champ ISBN : ISBN (monovalué) ##
+## Champ `ISBN` : Numéro officiel du document (ISBN, ISSN, DOI...) (texte structuré, monovalué) ##
 
 ### Description ###
 
-ISBN.
+Numéro officiel du document (ISBN, ISSN, DOI...).
 
-Le champ ISBN est monovalué.
+Le champ `ISBN` est monovalué.
+
+Le champ `ISBN` contient plusieurs informations qui doivent être saisies selon le format suivant :
+
+    zone1 `sép1` zone2 `sép2` zone3
+
+*Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
+
+- zone1 : contient...
+- zone2 : indique...
+- zone3 : optionnel, permet de...
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

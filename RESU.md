@@ -1,10 +1,17 @@
-## Champ RESU : RESUME (monovalué) ##
+## Champ `RESU` : Résumé (texte, monovalué) ##
 
 ### Description ###
 
-RESUME.
+Résumé.
 
-Le champ RESU est monovalué.
+Le champ `RESU` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

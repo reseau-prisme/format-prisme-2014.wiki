@@ -1,10 +1,17 @@
-## Champ MEL : Adresse email (monovalué) ##
+## Champ `MEL` : Adresse email (e-mail, monovalué) ##
 
 ### Description ###
 
 Adresse email.
 
-Le champ MEL est monovalué.
+Le champ `MEL` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

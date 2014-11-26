@@ -1,10 +1,17 @@
-## Champ TI : TITRE (monovalué) ##
+## Champ `TI` : Titre (texte, monovalué) ##
 
 ### Description ###
 
-TITRE.
+Titre.
 
-Le champ TI est monovalué.
+Le champ `TI` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

@@ -1,10 +1,17 @@
-## Champ PAG : PAGINATION (monovalué) ##
+## Champ `PAG` : Pagination (texte, monovalué) ##
 
 ### Description ###
 
-PAGINATION.
+Pagination.
 
-Le champ PAG est monovalué.
+Le champ `PAG` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

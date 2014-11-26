@@ -1,10 +1,19 @@
-## Champ TP : TITRE DE LA REVUE (monovalué) ##
+## Champ `TP` : Titre de la revue (texte, sur table, monovalué) ##
 
 ### Description ###
 
-TITRE DE LA REVUE.
+Titre de la revue.
 
-Le champ TP est monovalué.
+Le champ `TP` est monovalué.
+
+Le champ `TP` utilise la table [table-revues](table-revues).
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

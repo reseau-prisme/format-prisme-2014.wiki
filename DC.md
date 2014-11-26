@@ -1,10 +1,17 @@
-## Champ DC : DATE DE CONSULTATION DU SITE (monovalué) ##
+## Champ `DC` : Date de consultation du site (date, monovalué) ##
 
 ### Description ###
 
-DATE DE CONSULTATION DU SITE.
+Date de consultation du site.
 
-Le champ DC est monovalué.
+Le champ `DC` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

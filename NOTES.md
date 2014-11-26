@@ -1,10 +1,17 @@
-## Champ NOTES : Notes et autres informations (monovalué) ##
+## Champ `NOTES` : Notes et autres informations (texte, monovalué) ##
 
 ### Description ###
 
 Notes et autres informations.
 
-Le champ NOTES est monovalué.
+Le champ `NOTES` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###

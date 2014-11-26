@@ -1,10 +1,17 @@
-## Champ REF : REFERENCE (monovalué) ##
+## Champ `REF` : Numéro de référence (entier, monovalué) ##
 
 ### Description ###
 
-REFERENCE.
+Numéro de référence.
 
-Le champ REF est monovalué.
+Le champ `REF` est monovalué.
+
+
+### Règles de saisie ###
+
+- ...
+- ...
+- ...
 
 
 ### Exemples ###
