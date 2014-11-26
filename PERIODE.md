@@ -42,8 +42,7 @@ inscrire : novembre-décembre 2014
 
 ### Remarques et cas particuliers ###
 
-- si la revue contient 2 périodicités, inscrire les deux n séoparant par [espace] [virgule]
-Les cahiers de l'actif n° 4
+- si la revue ...
 
 ### Correspondance format Docalist ###
 edition		
