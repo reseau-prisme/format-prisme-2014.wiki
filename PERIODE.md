@@ -15,6 +15,15 @@ Livre : le type de l'édition : nouvelle édition, édition revue et corrigée,.
 ### Règles de saisie ###
 - dans docalist
 
+Saisir les indications inscrites sur la revue
+
+Pas de majuscules
+
+Remplacer le [/] par [-]
+
+Pas d’espace de part et d’autre du trait d’union
+
+
 - dans les bases internes
 
 Saisir les indications inscrites sur la revue
