@@ -1,4 +1,4 @@
-## Champ PERIODE : PERIODICITE (monovalué) ##
+## Champ PERIODE : PERIODICITE (monovalué) ##
 
 ### Description ###
 
@@ -6,6 +6,9 @@ PERIODICITE.
 
 Le champ PERIODE est monovalué.
 
+### Règles de saisie ###
+- dans docalist
+- dans les bases internes
 
 ### Exemples ###
 
@@ -13,10 +16,6 @@ Le champ PERIODE est monovalué.
 - ...
 - ...
 
-
 ### Remarques et cas particuliers ###
 
-1. ...
-2. ...
-3. ...
-
+### Correspondance format Docalist ###
