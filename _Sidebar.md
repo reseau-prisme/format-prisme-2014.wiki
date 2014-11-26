@@ -4,5 +4,4 @@
 * [Tables d'autorité](Tables)
 * [Format d'échange](Format-d'échange)
 
-  
 - [Historique du wiki](_history)
