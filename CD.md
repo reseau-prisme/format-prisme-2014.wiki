@@ -5,7 +5,8 @@
 Candidats descripteurs.
 
 Le champ `CD` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
-Ce séparateur *ne doit pas* être utilisé au sein d'un article.
+
+*Important* : le séparateur *ne doit pas* être utilisé au sein d'un article.
 
 
 ### Règles de saisie ###

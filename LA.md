@@ -5,7 +5,8 @@
 Langue.
 
 Le champ `LA` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
-Ce séparateur *ne doit pas* être utilisé au sein d'un article.
+
+*Important* : le séparateur *ne doit pas* être utilisé au sein d'un article.
 
 Le champ `LA` utilise la table [table-langues](table-langues).
 

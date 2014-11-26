@@ -8,7 +8,7 @@ Le champ `ND` est monovalué.
 
 Le champ `ND` contient plusieurs informations qui doivent être saisies selon le format suivant :
 
-    zone1 `sép1` zone2 `sép2` zone3
+> zone1 `sép1` zone2 `sép2` zone3
 
 *Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
 

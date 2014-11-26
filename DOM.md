@@ -5,7 +5,8 @@
 Domaine.
 
 Le champ `DOM` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
-Ce séparateur *ne doit pas* être utilisé au sein d'un article.
+
+*Important* : le séparateur *ne doit pas* être utilisé au sein d'un article.
 
 Le champ `DOM` utilise la table [table-domaines](table-domaines).
 
