@@ -22,6 +22,7 @@ Pas d’espace de part et d’autre du trait d’union
 ### Exemples ###
 
 - ![](http://www.afertes.org/capture.jpg)
+
 inscrire : novembre-décembre 2014
 
 ### Remarques et cas particuliers ###
