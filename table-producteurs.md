@@ -1,6 +1,6 @@
 ## Table `table-producteurs` : libellé de la table ##
 
-La table `table-producteurs` représente/permet de/sert à ...
+La table `table-producteurs` Elle contient tous les organismes producteurs de notices.
 
 Elle est utilisée pour le champ [`OP`](OP).
 
