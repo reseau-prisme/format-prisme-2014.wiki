@@ -8,6 +8,7 @@ Le format Prisme 2014 utilise les tables d'autorité suivantes :
 | [table-types : libellé de la table](table-types)                       | [`TY`](TY)                     |
 | [table-genres : libellé de la table](table-genres)                     | [`GEN`](GEN)                   |
 | [table-genres-articles : genre du document](table-genres-article)                     | [`GEN`](GEN)                   |
+| [table-genres-book : genre du document](table-genres-book)                     | [`GEN`](GEN)                   |
 | [table-supports : libellé de la table](table-supports)                 | [`SUP`](SUP)                   |
 | [table-roles : libellé de la table](table-roles)                       | [`AUCO`](AUCO), [`AS`](AS)     |
 | [table-revues : libellé de la table](table-revues)                     | [`TP`](TP)                     |
