@@ -15,12 +15,13 @@ Le champ `TY` utilise la table [table-types](table-types).
 
 - Se reporter à la table [table-types](table-types)
 
+- Première lettre en majuscule, le reste en minuscules et au singulier
+
 
 ### Exemples ###
 
-- ...
-- ...
-- ...
+- Article
+- Film
 
 
 ### Remarques et cas particuliers ###
