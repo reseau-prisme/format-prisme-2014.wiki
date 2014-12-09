@@ -1,4 +1,4 @@
-## Table `table-producteurs` : libellé de la table ##
+## Table `table-producteurs` : Organisme ##
 
 La table `table-producteurs` Elle contient tous les organismes producteurs de notices.
 
