@@ -8,24 +8,20 @@ Le champ `OP` est monovalué.
 
 Le champ `OP` utilise la table [table-producteurs](table-producteurs).
 
+Elle permet d'identifier l'organisme producteur de la notice
 
 ### Règles de saisie ###
 
-- ...
-- ...
-- ...
+- SIGLE-Ville (ou région)  
 
 
 ### Exemples ###
 
-- ...
-- ...
-- ...
+- SSE-Paris
+
 
 
 ### Remarques et cas particuliers ###
 
-1. ...
-2. ...
-3. ...
+1. Pour les organismes ayant plusieurs sites membres de Prisme dans la même région, saisir sous la forme : ?
 
