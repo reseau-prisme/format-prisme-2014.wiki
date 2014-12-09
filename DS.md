@@ -11,7 +11,9 @@ Le champ `DS` est **obligatoire**.
 ### Règles de saisie ###
 
 - Date de saisie du document : ANNEE-MOIS-JOUR
+
 Les éléments sont séparés par des tirets, année sur 4 chiffres
+
 - Dans Docalist, le logiciel gère la date en automatique.
 
 
