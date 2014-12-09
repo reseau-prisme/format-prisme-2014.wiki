@@ -8,12 +8,12 @@ Le champ `GEN` est répétable, vous pouvez saisir plusieurs articles en les sé
 
 *Important* : le séparateur *ne doit pas* être utilisé au sein d'un article.
 
-Le champ `GEN` utilise la table [table-genres](table-genres).
+Le champ `GEN` utilise les tables :
 
 | Type de notice | Table correspondante |
 |----------------|----------------------|
-| Article        | table-genre-articles(table-genre-articles) |
-| Livre          | table-genre-book(table-genre-book)     |
+| Article        | [table-genre-articles](table-genre-articles) |
+| Livre          | [table-genre-book](table-genre-book)     |
 | …              |                      |
 
 ### Règles de saisie ###
