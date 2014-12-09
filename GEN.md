@@ -12,8 +12,8 @@ Le champ `GEN` utilise les tables :
 
 | Type de notice | Table correspondante |
 |----------------|----------------------|
-| Article        | [table-genre-articles](table-genre-articles) |
-| Livre          | [table-genre-book](table-genre-book)     |
+| Article        | [table-genres-articles](table-genres-articles) |
+| Livre          | [table-genres-book](table-genres-book)     |
 | …              |                      |
 
 ### Règles de saisie ###
