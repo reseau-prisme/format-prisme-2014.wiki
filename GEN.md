@@ -10,6 +10,11 @@ Le champ `GEN` est répétable, vous pouvez saisir plusieurs articles en les sé
 
 Le champ `GEN` utilise la table [table-genres](table-genres).
 
+| Type de notice | Table correspondante |
+|----------------|----------------------|
+| Article        | table-genre-articles(table-genre-articles) |
+| Livre          | table-genre-book(table-genre-book)     |
+| …              |                      |
 
 ### Règles de saisie ###
 
