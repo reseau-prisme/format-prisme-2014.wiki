@@ -16,17 +16,17 @@ Le séparateur entre l'url et la date est ` : `. `[espace deux-points espace]`
 
 -  URL : page consultée le AAAAMMJJ
 
-- **Pour le type de notices Article :**
+- **Pour le type de notices Article :** 
 
-S’il s’agit d’une revue Cairn :
+S’il s’agit d’une revue Cairn : 
 1. Faire systématiquement un copier-coller de l’adresse html indiquée sur le site de
-Cairn
+Cairn 
 2. Lorsqu’il s’agit d’une fiche chapeau, l’adresse html doit être celle qui permet
-d’accéder au sommaire de la revue
+d’accéder au sommaire de la revue 
 Pour une revue en attente de mise en ligne, copier-coller l’adresse html de la revue
-et la compléter avec le numéro à paraître
+et la compléter avec le numéro à paraître 
 3. Pour une notice d’un article, l’adresse html est celle qui est indiquée sur la
-première page de l’article en ligne
+première page de l’article en ligne 
 Pour un article en attente de mise en ligne, copier-coller l’adresse html de la revue
 et la compléter avec le numéro et la page à paraître
 
