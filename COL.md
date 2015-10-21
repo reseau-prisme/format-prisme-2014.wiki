@@ -6,15 +6,18 @@ Colloque.
 
 Le champ `COL` est monovalué.
 
-Le champ `COL` contient plusieurs informations qui doivent être saisies selon le format suivant :
+Le champ `TN` est **facultatif**.
 
-> zone1 `sép1` zone2 `sép2` zone3
+Chacun des articles du champ `COL` est structuré selon le format suivant.
 
-*Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
+> zone1 `(` zone2 `)` `:` zone3 `/` zone4
 
-- zone1 : contient...
-- zone2 : indique...
-- zone3 : optionnel, permet de...
+*Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
+
+- zone1 : contient le nom du colloque
+- zone2 : optionnel, indique le numéro du colloque
+- zone3 : optionnel, permet de préciser la date
+- zone4 : optionnel, permet de préciser la localisation
 
 
 ### Règles de saisie ###
@@ -26,9 +29,9 @@ Le champ `COL` contient plusieurs informations qui doivent être saisies selon l
 
 ### Exemples ###
 
-- ...
-- ...
-- ...
+- Assises nationales des avocats d'enfants (10eme) : 2009 / Paris
+- Assises nationales des avocats d'enfants : 2009 / Paris
+- Assises nationales des avocats d'enfants (10eme)
 
 
 ### Remarques et cas particuliers ###
