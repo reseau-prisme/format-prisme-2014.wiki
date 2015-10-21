@@ -21,8 +21,7 @@ Voici la liste des champs disponibles :
 | [VOL](VOL)               | Numéro de volume                    | texte, monovalué |
 | [NUM](NUM)               | Numéro de fascicule                 | texte, monovalué |
 | [PERIODE](PERIODE)       | Périodicité                         | texte, monovalué |
-| [ED](ED)                 | Editeur                             | texte structuré, monovalué |
-| [EDLIEU](EDLIEU)         | Lieu d'édition                      | texte, monovalué |
+| [ED](ED)                 | Editeur                             | texte structuré, répétable |
 | [EDCOL](EDCOL)           | Collection                          | texte, monovalué |
 | [EDNUM](EDNUM)           | Réédition                           | texte, monovalué |
 | [ISBN](ISBN)             | Numéro officiel du document (ISBN, ISSN, DOI...) | texte structuré, monovalué |
