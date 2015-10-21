@@ -7,7 +7,9 @@ Adresse du site et date de consultation du site.
 Le champ `URL` est **facultatif**.
 
 Le champ `URL` est répétable, vous pouvez saisir plusieurs articles en les séparant par `, `.
-Le séparateur entre l'url et la date est ` : `
+`[virgule espace]`
+
+Le séparateur entre l'url et la date est ` : `. `[espace deux-point espace]`
 
 
 ### Règles de saisie ###
