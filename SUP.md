@@ -4,16 +4,21 @@
 
 Support du document.
 
-Le champ `SUP` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
+Le champ `SUP` est **facultatif**.
 
-*Important* : le séparateur *ne doit pas* être utilisé au sein d'un article.
+Le champ `SUP` est évolutif.
+
+Le champ `SUP` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
 
 Le champ `SUP` utilise la table [table-supports](table-supports).
 
 
 ### Règles de saisie ###
 
-- ...
+-  **Pour le type de notices Article :**
+Par défaut : « Document imprimé »
+Pour un article sur Cairn : indiquer deux supports : Document imprimé, Document en
+ligne
 - ...
 - ...
 
