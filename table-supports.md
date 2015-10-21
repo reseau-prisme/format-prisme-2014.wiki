@@ -4,4 +4,14 @@ La table `table-supports` représente/permet de/sert à ...
 
 Elle est utilisée pour le champ [`SUP`](SUP).
 
-Contenu de la table (sous forme de tableau), lien vers une source (par exemples codes iso), infos supplémentaires (par exemple thesaurus)
+
+| Code | Libellé           |                                                       |
+|------|-------------------|-------------------------------------------------------|
+| AC   | CD Audio          | CD audio, dans n’importe quel format d’enregistrement |
+| BA   | Livre             |                                                       |
+| DB   | CDRom             |                                                       |
+| EC   | Document en ligne | Contenu numérique uniquement accessible en ligne.     |
+| PA   | Document imprimé  |                                                       |
+| VI   | DVD               | DVD vidéo                                             |
+| VJ   | Vidéocassette     | Cassette vidéo VHS                                    |
+| VO   | Blu-ray           | DVD haute définition, format Blu-ray                  |
