@@ -18,7 +18,7 @@ Le champ `GEN` utilise les tables :
 
 ### Règles de saisie ###
 
-- **Pour les types de notices Article :**
+- **Pour le type de notices Article :**
 À renseigner quand l’article est spécifiquement une biographie, une BD, un reportage…
 Si l’article est une analyse d’un sujet : ne rien indiquer
 - ...
@@ -27,9 +27,7 @@ Si l’article est une analyse d’un sujet : ne rien indiquer
 
 ### Exemples ###
 
-- ...
-- ...
-- ...
+- Se reporter aux tables ci dessus
 
 
 ### Remarques et cas particuliers ###
