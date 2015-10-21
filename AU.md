@@ -4,9 +4,11 @@
 
 Personne(s) auteur.
 
-Le champ `AU` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
+Le champ `AU` est **facultatif**.
 
-*Important* : le séparateur *ne doit pas* être utilisé au sein d'un article.
+Le champ `AU` est répétable.
+
+Vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
 
 Chacun des articles du champ `AU` est structuré selon le format suivant.
 
