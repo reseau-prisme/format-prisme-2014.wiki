@@ -4,6 +4,8 @@
 
 Genre du document.
 
+Le champ `OP` est **facultatif**.
+
 Le champ `GEN` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
 
 Le champ `GEN` utilise les tables :
@@ -16,7 +18,7 @@ Le champ `GEN` utilise les tables :
 
 ### Règles de saisie ###
 
-- Pour les types de notices Article :
+- **Pour les types de notices Article :**
 À renseigner quand l’article est spécifiquement une biographie, une BD, un reportage…
 Si l’article est une analyse d’un sujet : ne rien indiquer
 - ...
