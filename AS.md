@@ -4,6 +4,8 @@
 
 Personne(s) auteur secondaire.
 
+Le champ `AS` est **facultatif**.
+
 Le champ `AS` est répétable, vous pouvez saisir plusieurs articles en les séparant par  `, `.
 `[virgule espace]`
 
