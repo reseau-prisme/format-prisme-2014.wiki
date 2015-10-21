@@ -8,6 +8,8 @@ Le champ `VOL` est monovalué.
 
 Le champ `VOL` est **facultatif**.
 
+Le champ `VOL` comprend les informations de volume ou de tome
+
 
 ### Règles de saisie ###
 
@@ -19,7 +21,7 @@ Le champ `VOL` est **facultatif**.
 
 - vol. 5
 - vol. XXV
-- ...
+- tome 5
 
 
 ### Remarques et cas particuliers ###
