@@ -11,7 +11,6 @@ Voici la liste des champs disponibles :
 | [GEN](GEN)               | Genre du document                   | texte, sur table, répétable |
 | [SUP](SUP)               | Support du document                 | texte, sur table, répétable |
 | [URL](URL)               | Adresse du site                     | url, monovalué |
-| [DC](DC)                 | Date de consultation du site        | date, monovalué |
 | [AU](AU)                 | Personne(s) auteur                  | texte structuré, répétable |
 | [AUCO](AUCO)             | Collectivité(s) auteur              | texte structuré, sur table, répétable |
 | [AS](AS)                 | Personne(s) auteur secondaire       | texte structuré, sur table, répétable |
