@@ -10,7 +10,7 @@ Voici la liste des champs disponibles :
 | [TY](TY)                 | Type de document                    | texte, sur table, monovalué |
 | [GEN](GEN)               | Genre du document                   | texte, sur table, répétable |
 | [SUP](SUP)               | Support du document                 | texte, sur table, répétable |
-| [URL](URL)               | Adresse du site                     | url, monovalué |
+| [URL](URL)               | Adresse du site                     | url, répétable |
 | [AU](AU)                 | Personne(s) auteur                  | texte structuré, répétable |
 | [AUCO](AUCO)             | Collectivité(s) auteur              | texte structuré, sur table, répétable |
 | [AS](AS)                 | Personne(s) auteur secondaire       | texte structuré, sur table, répétable |
