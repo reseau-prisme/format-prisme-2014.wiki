@@ -6,6 +6,8 @@ Organisme producteur.
 
 Le champ `OP` est monovalué.
 
+Le champ `OP` est **obligatoire**.
+
 Le champ `OP` utilise la table [table-producteurs](table-producteurs).
 
 Elle permet d'identifier l'organisme producteur de la notice
