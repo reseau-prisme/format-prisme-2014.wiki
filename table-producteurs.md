@@ -2,6 +2,8 @@
 
 La table `table-producteurs` Elle contient tous les organismes producteurs de notices.
 
+Cette table est évolutive en fonction des adhésions Prisme
+
 Elle est utilisée pour le champ [`OP`](OP).
 
 Contenu de la table : 
