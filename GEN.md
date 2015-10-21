@@ -4,7 +4,9 @@
 
 Genre du document.
 
-Le champ `OP` est **facultatif**.
+Le champ `GEN` est **facultatif**.
+
+Le champ `GEN` est évolutif.
 
 Le champ `GEN` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
 
