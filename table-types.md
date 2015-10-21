@@ -4,6 +4,8 @@ La table `table-types` représente/permet de/sert à ...
 
 Elle est utilisée pour le champ [`TY`](TY).
 
+Cette table est évolutive
+
 Contenu de la table :
 
 | Type de notice        | Correspondance Docalist                 | Description                                               |
