@@ -4,10 +4,11 @@
 
 Autres caractéristiques matérielles.
 
-Le champ `PAGCOL` est répétable, vous pouvez saisir plusieurs articles en les séparant par `séparateur`.
+Le champ `PAGCOL` est **facultatif**.
 
-*Important* : le séparateur *ne doit pas* être utilisé au sein d'un article.
+Le champ `PAGCOL` est répétable, vous pouvez saisir plusieurs articles en les séparant par `, `.
 
+Le champ `PAGCOL` utilise la table [table-types](table-types).
 
 ### Règles de saisie ###
 
