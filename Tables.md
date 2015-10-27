@@ -12,6 +12,7 @@ Le format Prisme 2014 utilise les tables d'autorité suivantes :
 | [table-supports : libellé de la table](table-supports)                 | [`SUP`](SUP)                   |
 | [table-roles : libellé de la table](table-roles)                       | [`AUCO`](AUCO), [`AS`](AS)     |
 | [table-revues : libellé de la table](table-revues)                     | [`TP`](TP)                     |
+| [table-format : libellé de la table](table-format)                   | [`PAGCOL`](PAGCOL)                     |
 | [table-langues : libellé de la table](table-langues)                   | [`LA`](LA)                     |
 | [table-domaines : libellé de la table](table-domaines)                 | [`DOM`](DOM)                   |
 | [thesaurus-prisme : libellé de la table](thesaurus-prisme)             | [`DE`](DE)                     |
