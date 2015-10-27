@@ -4,17 +4,20 @@
 
 Diplôme.
 
+Le champ `ND` est **facultatif**.
+
 Le champ `ND` est monovalué.
 
-Le champ `ND` contient plusieurs informations qui doivent être saisies selon le format suivant :
+Chacun des articles du champ `ND` est structuré selon le format suivant.
 
-> zone1 `sép1` zone2 `sép2` zone3
+> zone1 `(` zone2 `)` `:` zone3 `/` zone4
 
-*Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
+*Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
 
-- zone1 : contient...
-- zone2 : indique...
-- zone3 : optionnel, permet de...
+- zone1 : contient le Type de diplôme
+- zone2 : optionnel, indique la spécialité
+- zone3 : optionnel, permet de préciser l'année
+- zone4 : optionnel, permet de préciser la localisation
 
 
 ### Règles de saisie ###
@@ -26,7 +29,7 @@ Le champ `ND` contient plusieurs informations qui doivent être saisies selon le
 
 ### Exemples ###
 
-- ...
+- Doctorat (Economie) : 2015 / Paris
 - ...
 - ...
 
