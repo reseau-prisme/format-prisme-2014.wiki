@@ -4,24 +4,16 @@
 
 Numéro officiel du document (ISBN, ISSN, DOI...).
 
+Le champ `ISBN` est **facultatif**.
+
 Le champ `ISBN` est monovalué.
-
-Le champ `ISBN` contient plusieurs informations qui doivent être saisies selon le format suivant :
-
-> zone1 `sép1` zone2 `sép2` zone3
-
-*Important* : vous devez veillez à bien utiliser les séparateurs indiqués pour délimiter chacune des informations.
-
-- zone1 : contient...
-- zone2 : indique...
-- zone3 : optionnel, permet de...
 
 
 ### Règles de saisie ###
 
-- ...
-- ...
-- ...
+- **Pour le type de notice Livre :** Le champ `ISBN` est **obligatoire**.
+- Pour le type de notice Livre, il faut indiquer l'EAN. Utiliser la douchette et ainsi éviter les erreurs de transcription
+- N'indiquez que les numéros
 
 
 ### Exemples ###
