@@ -4,14 +4,14 @@
 
 Date de publication.
 
+Le champ `DP` est **obligatoire**.
+
 Le champ `DP` est monovalué.
 
 
 ### Règles de saisie ###
 
-- ...
-- ...
-- ...
+- Ne mettre que l'année
 
 
 ### Exemples ###
